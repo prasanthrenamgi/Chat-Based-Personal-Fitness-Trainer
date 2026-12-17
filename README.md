@@ -169,4 +169,4 @@ MIT License - feel free to use this project for your portfolio!
 ---
 
 Built with ❤️ using the MERN stack and Google Gemini AI
-- Tarun Kumar👨‍💻
+- Renamgi Prasanth👨‍💻
